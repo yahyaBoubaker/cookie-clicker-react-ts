@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  background: linear-gradient(to bottom, #f6d365, #fda085);
+  font-family: "Arial", sans-serif;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.header {
+  margin-bottom: 40px;
+}
+
+.title {
+  font-size: 40px;
+}
+
+.cookie-main {
+  font-size: 80px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.cookie-main:active {
+  transform: scale(1.2) rotate(5deg);
+}
+
+.main {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 50px;
+}
+
+/* LEFT PANEL */
+.left-panel {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.upgrade-btn {
+  padding: 15px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  background: white;
+  transition: all 0.2s ease;
+}
+
+.upgrade-btn:hover {
+  transform: translateY(-3px);
+  background: #ffe082;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+  width: 30%;
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.podium {
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 12px;
+}
+
+.place-1 {
+  background: gold;
+}
+
+.place-2 {
+  background: silver;
+}
+
+.place-3 {
+  background: #cd7f32;
+}
+.username-input {
+  padding: 8px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+}
+
+.save-btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background: #4caf50;
+  color: white;
+}
+
+.save-btn:hover {
+  background: #45a049;
+}
+.reset-btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background: #f44336;
+  color: white;
+}
+
+.reset-btn:hover {
+  background: #d32f2f;
+}
